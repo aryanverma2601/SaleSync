@@ -19,3 +19,16 @@ git clone https://github.com/aryanverma2601/SaleSync.git
 ```
 
 2. Follow the backend and frontend-specific setup instructions in their respective folders.
+
+## Usage
+
+- Backend: Start the backend server (see backend/README for commands).
+- Frontend: Run the frontend dev server and open the UI in your browser.
+
+Example frontend dev command:
+
+```bash
+cd frontend
+pnpm install
+pnpm dev
+```
