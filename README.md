@@ -32,3 +32,11 @@ cd frontend
 pnpm install
 pnpm dev
 ```
+
+## Contributing
+
+Contributions are welcome. Please open issues for bugs or feature requests, and submit pull requests for proposed changes. Include tests and update documentation where appropriate.
+
+Guidelines:
+- Fork the repo and create a feature branch.
+- Run linters and tests locally before submitting a PR.
