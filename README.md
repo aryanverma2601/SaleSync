@@ -40,3 +40,8 @@ Contributions are welcome. Please open issues for bugs or feature requests, and 
 Guidelines:
 - Fork the repo and create a feature branch.
 - Run linters and tests locally before submitting a PR.
+
+## License
+
+This project is available under the MIT License. See the `LICENSE` file for details.
+
