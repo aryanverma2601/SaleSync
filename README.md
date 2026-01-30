@@ -105,7 +105,7 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 
 ## Contact
 
-For questions or support, contact the SaleSync team or open an issue on GitHub.
+For questions or support open an issue on GitHub.
 
 ---
 
