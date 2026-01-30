@@ -45,3 +45,11 @@ Guidelines:
 
 This project is available under the MIT License. See the `LICENSE` file for details.
 
+## Contact
+
+Maintainer: Aryan Verma
+
+--
+
+If you'd like, I can push these commits to `https://github.com/aryanverma2601/SaleSync.git`. Pushing will require GitHub authentication (PAT or SSH). Let me know how you'd like to proceed.
+
